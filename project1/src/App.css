@@ -1,0 +1,57 @@
+.main_content{
+padding-left: 12px;
+padding-right: 12px;
+}
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  background-color: aquamarine;
+  padding: 6px;
+}
+.navbar.logo{
+  font-size: 20px;
+  font-weight: bolder;
+}
+.navbar .menu_links {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+.menu_links .link a{
+  text-decoration: none;
+  color: black;
+  &:hover{
+    text-decoration: underline solid 1px;
+  }
+}
+.buttons{
+  display: flex;
+  gap: 12px;
+}
+button{
+  background-color: blue;
+  padding: 8px 6px;
+  border-radius: 3px;
+  width: 65px;
+
+}
+.blog_section{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+.blog_section .card{
+  width: 400px;
+  height: 400px;
+  border: black 1px;
+  border-radius: 8px;
+  background-color: grey;
+  border: solid black;
+}
+.card img{
+  width: 100%;
+  height: 50%;
+}
